@@ -1,6 +1,6 @@
 <p align="center">
   <img src="ascii-art.png" width="260" alt="Retrato en arte ASCII de Jhon Ureta">
-  <img src="perfil.svg"  height="350" width="500" alt="Jhon Ureta: estudiante de Ingeniería de Software (UTP, 7.º ciclo), enfocado en ciberseguridad defensiva (SOC) y redes (NOC). Lima, Perú. Stack: PowerShell, SQL Server, Java. Aprendiendo: Python, SIEM, redes TCP/IP. Busco prácticas pre-profesionales en SOC/NOC.">
+  <img src="perfil.svg"  height="340" width="500" alt="Jhon Ureta: estudiante de Ingeniería de Software (UTP, 7.º ciclo), enfocado en ciberseguridad defensiva (SOC) y redes (NOC). Lima, Perú. Stack: PowerShell, SQL Server, Java. Aprendiendo: Python, SIEM, redes TCP/IP. Busco prácticas pre-profesionales en SOC/NOC.">
 </p>
 
 ## Proyectos
