@@ -25,7 +25,7 @@ jhon@github ----------------------------------------
 
 | Proyecto | Qué hice |
 |---|---|
-| [Sistema de Gestión Académica](ENLACE_AL_REPO) | Seguridad y operación de una app en Java + SQL Server: reglas de firewall, respaldos automatizados con PowerShell y monitoreo del servidor. Proyecto universitario en equipo. |
+| [Sistema de Gestión Académica](https://github.com/EfrainAlmer/sistema-gestion-academica) | Seguridad y operación de una app en Java + SQL Server: reglas de firewall, respaldos automatizados con PowerShell y monitoreo del servidor. Proyecto universitario en equipo. |
 | [Aprendizaje en ciberseguridad y redes](ENLACE_AL_REPO) | Mis notas de Cisco NetAcad y TryHackMe, con laboratorios de Packet Tracer. |
 
 ## En curso
